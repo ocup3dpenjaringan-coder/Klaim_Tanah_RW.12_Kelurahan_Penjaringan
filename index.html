@@ -164,7 +164,7 @@ footer{border-top:3px solid var(--teal)}
 .zb button:disabled,.fab button:disabled{opacity:.35;cursor:not-allowed}
 .fab{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:15;display:flex;align-items:center;gap:6px;padding:5px 8px;background:var(--card);border:2px solid var(--acc);border-radius:99px;box-shadow:0 4px 16px rgba(15,27,45,.28)}
 .fab button{background:var(--acc);border-color:var(--acc)}
-#lb.on+.fab{display:none}
+#lb.on~.fab{display:none}
 #lb .bar{background:linear-gradient(90deg,#1e3a8a,#6d28d9)}
 #lb #zo,#lb #zi{width:44px;height:44px;padding:0;font-size:28px;font-weight:700;line-height:1;background:#fff;color:#1e3a8a;border-color:#fff;border-radius:50%}
 #lb #cl{background:#be123c;border-color:#be123c}
@@ -203,6 +203,11 @@ nav a[aria-current=page]{outline:3px solid var(--ink);outline-offset:2px}
 .menu a:hover,.menu a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .menu b{display:block;font:600 20px "IBM Plex Serif",Georgia,serif;margin-bottom:4px}
 .menu span{font-size:14.5px;line-height:1.5}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+main,header{overflow-wrap:anywhere;word-break:normal}
+main button,main a{overflow-wrap:anywhere}
+@media(max-width:600px){.wrap{padding-left:14px;padding-right:14px}main button,.chips button{min-height:40px}.news a,.menu a{padding:14px}}
+
 .news{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin:8px 0 28px}
 .news a{display:flex;flex-direction:column;gap:6px;padding:16px 18px;border:2px solid var(--line);border-left:8px solid var(--acc);border-radius:12px;background:var(--card);color:var(--ink);text-decoration:none;box-shadow:0 2px 8px rgba(15,27,45,.12);transition:transform .15s}
 .news a:hover,.news a:focus-visible{transform:translateY(-2px);outline:3px solid var(--acc);outline-offset:3px}
@@ -236,7 +241,7 @@ nav a[aria-current=page]{outline:3px solid var(--ink);outline-offset:2px}
 #pd #pdc{background:#be123c;border-color:#be123c;font-weight:600;min-width:44px;min-height:44px}
 #pd iframe{flex:1;width:100%;border:0;background:#fff}
 #pd .hint{margin:0;padding:6px 14px;font-size:14px;line-height:1.5;background:#16212b;color:#d3dce3}
-#pd+.fab,#pd.on~.fab{display:none}
+#pd.on~.fab{display:none}
 </style></head><body>
 <header><div class="wrap">
 <h1>Kronologi berkas ahli waris Syech Ali bin Amir bin Sanad</h1>
